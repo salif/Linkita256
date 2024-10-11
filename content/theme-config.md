@@ -1,14 +1,14 @@
 +++
-title = "Theme Config Guide"
+title = "Ръководство за конфигуриране на темата"
 date = "2022-10-20"
-description = "The config fo Linkita theme."
+description = "Конфигуриране на темата Линкита."
 [taxonomies]
 tags = ["theme", "markdown"]
 +++
 
-You can customize Linkita theme by editing `config.toml`.
+Можете да персонализирате темата Линкита, като редактирате `config.toml`.
 
-Here are all the Linkita theme options:
+Ето всички опции за темата:
 
 ```toml
 # The Linkita theme style config.
@@ -51,7 +51,7 @@ name = "github"
 url = "https://github.com/salif/linkita"
 
 [[extra.profile.social]]
-name = "twitter"
+name = "bluesky"
 url = "https://github.com/salif/linkita"
 
 [[extra.profile.social]]

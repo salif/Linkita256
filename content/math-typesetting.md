@@ -1,7 +1,7 @@
 +++
-title = "Math Typesetting"
+title = "Математика"
 date = "2022-10-20"
-description = "A brief guide to setup KaTeX"
+description = "Кратко ръководство за настройка на KaTeX"
 extra.math = true
 +++
 
