@@ -3,7 +3,7 @@ title = "Шорткодове"
 date = "2022-10-20"
 description = "Шорткодове за темата Линкита."
 [taxonomies]
-tags = ["markdown", "css", "html"]
+tags = ["маркдаун", "css", "html"]
 [extra]
 mermaid = true
 +++
