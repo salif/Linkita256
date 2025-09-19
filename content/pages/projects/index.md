@@ -1,5 +1,5 @@
 +++
-title = "Моите проекти"
+title = "My Projects"
 #description = ""
 path = "projects"
 +++

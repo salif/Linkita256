@@ -1,9 +1,9 @@
 +++
 title = "Архив"
 #description = ""
-path = "archive"
+path = "bg/archive"
 template = "archive.html"
 [extra]
-section = "_index.md"
+section = "_index.bg.md"
 date_format = "%d %b"
 +++
