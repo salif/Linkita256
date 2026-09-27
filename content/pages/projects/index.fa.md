@@ -1,7 +1,7 @@
 +++
-title = "Projektit"
+title = "پروژه‌های من"
 #description = ""
-path = "fi/projects"
+path = "fa/projects"
 +++
 
 {{ <projects path="data.toml" format="toml" /> }}
