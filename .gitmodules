@@ -1,0 +1,5 @@
+[submodule "themes/Linkita256"]
+	path = themes/Linkita256
+	url = https://github.com/salif/Linkita256.git
+	branch = main
+	ignore = untracked
