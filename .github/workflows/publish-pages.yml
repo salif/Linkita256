@@ -9,14 +9,14 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           submodules: true
 
       - name: Upload Pages artifact
         uses: st1020/zola-deploy@v1
         with:
-          version: v0.23.6
+          version: v0.24.0
 
   deploy:
     needs: build
